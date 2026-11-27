@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sri Varshni M – AI/ML &amp; Software Developer</title>
+<meta name="description" content="Portfolio of Sri Varshni M, a Computer Science undergraduate working on AI, Machine Learning, Generative AI and software development.">
+<meta property="og:title" content="Sri Varshni M – AI/ML &amp; Software Developer">
+<meta property="og:description" content="AI/ML projects, internship experience, certifications and coding profiles.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050a14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23050a14'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%2322e4ff' font-family='monospace'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+<noscript><style>#hero h1,.tag,.cta,.rv{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=JetBrains+Mono:wght@400;700&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050a14;--panel:#0b1424;--line:#16304a;--cyan:#22e4ff;--violet:#9b6bff;--rose:#ff4d8d;--text:#d8e6f5;--dim:#7f95ad;
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:300 1rem/1.7 'Sora',system-ui,sans-serif;overflow-x:hidden}
+#rain{position:fixed;inset:0;z-index:0;opacity:.28;pointer-events:none}
+body::after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+main,nav,footer{position:relative;z-index:2}
+nav{position:sticky;top:env(safe-area-inset-top,0px);display:flex;gap:1.4rem;justify-content:flex-end;padding:.9rem 5vw;background:rgba(5,10,20,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav a{color:var(--dim);text-decoration:none;font:400 .85rem 'JetBrains Mono',monospace}
+nav a:hover,nav a:focus-visible{color:var(--cyan);outline:none}
+section{max-width:1000px;margin:0 auto;padding:5rem 5vw}
+h1,h2,h3{font-family:'Chakra Petch',sans-serif;margin:0}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);color:#fff;margin-bottom:2rem}
+h2::before{content:"> ";color:var(--cyan)}
+.mono{font-family:'JetBrains Mono',monospace}
+/* hero */
+#hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center}
+.term{background:rgba(11,20,36,.9);border:1px solid var(--line);border-radius:10px;box-shadow:0 0 40px rgba(34,228,255,.08);max-width:640px;overflow:hidden}
+.bar{display:flex;gap:6px;padding:.6rem .9rem;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.bar i:first-child{background:var(--rose)}
+.term pre{margin:0;padding:1rem 1.2rem;font:400 .85rem/1.8 'JetBrains Mono',monospace;color:var(--dim);white-space:pre-wrap;min-height:9.5em}
+.term b{color:var(--cyan);font-weight:400}.term em{color:var(--violet);font-style:normal}
+.cur{display:inline-block;width:.55em;height:1em;background:var(--cyan);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+#hero h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1;margin:2.2rem 0 .8rem;color:#fff;letter-spacing:.01em;position:relative;opacity:0}
+#hero.go h1{opacity:1;animation:glitch .9s steps(2) 1}
+@keyframes glitch{0%{text-shadow:3px 0 var(--rose),-3px 0 var(--cyan);transform:translateX(-4px)}30%{text-shadow:-3px 0 var(--rose),3px 0 var(--cyan);transform:translateX(3px)}60%{text-shadow:2px 0 var(--rose),-2px 0 var(--cyan);transform:none}100%{text-shadow:none;transform:none}}
+.tag{font-size:1.15rem;color:var(--dim);max-width:34em;opacity:0;transition:opacity .8s .4s}
+#hero.go .tag,#hero.go .cta{opacity:1}
+.cta{display:flex;gap:1rem;margin-top:2rem;opacity:0;transition:opacity .8s .7s;flex-wrap:wrap}
+.btn{padding:.7rem 1.4rem;border:1px solid var(--cyan);color:var(--cyan);text-decoration:none;border-radius:4px;font:500 .9rem 'Chakra Petch',sans-serif;transition:.2s}
+.btn:hover,.btn:focus-visible{background:var(--cyan);color:var(--bg);box-shadow:0 0 22px rgba(34,228,255,.5);outline:none}
+.btn.alt{border-color:var(--line);color:var(--text)}
+[hidden]{display:none!important}
+.vf{color:var(--cyan);font:400 .75rem 'JetBrains Mono',monospace;margin-left:.6rem;text-decoration:none;white-space:nowrap}
+.vf:hover,.vf:focus-visible{text-decoration:underline;outline:none}
+.proj .code{margin-top:.8rem;display:inline-block;padding:.35rem .9rem;font-size:.8rem}
+button.btn{background:transparent;cursor:pointer}
+/* panels */
+.row{display:grid;gap:1.2rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:6px;padding:1.3rem 1.5rem}
+.panel h3{font-size:1.15rem;color:#fff}
+.meta{font:400 .8rem 'JetBrains Mono',monospace;color:var(--cyan);margin:.2rem 0 .6rem}
+.panel p,.panel ul{margin:.4rem 0 0;color:var(--text)}
+.panel ul{padding-left:1.1rem}
+.score{display:flex;gap:2.5rem;margin-top:1rem;flex-wrap:wrap}
+.score div{font:700 1.9rem 'Chakra Petch',sans-serif;color:#fff}
+.score span{display:block;font:400 .75rem 'JetBrains Mono',monospace;color:var(--dim)}
+/* projects */
+.proj{cursor:pointer;border-left-color:var(--cyan);transition:border-color .25s,box-shadow .25s}
+.proj:hover,.proj:focus-visible{border-color:var(--cyan);box-shadow:0 0 24px rgba(34,228,255,.12);outline:none}
+.proj .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
+.proj .more>div{overflow:hidden}
+.proj.open .more{grid-template-rows:1fr}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.chips span{font:400 .75rem 'JetBrains Mono',monospace;padding:.2rem .6rem;border:1px solid var(--line);border-radius:99px;color:var(--cyan)}
+.hint{font:400 .75rem 'JetBrains Mono',monospace;color:var(--dim);margin-top:.7rem}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.skills .panel{border-left-color:var(--rose)}
+.skills h3{font-size:.95rem;color:var(--dim);font-weight:500;margin-bottom:.6rem}
+.skills div.chips{margin:0}
+.plat{display:block;text-decoration:none;color:inherit;transition:border-color .25s,box-shadow .25s}
+.plat:hover,.plat:focus-visible{border-color:var(--cyan);box-shadow:0 0 24px rgba(34,228,255,.12);outline:none}
+.plat .rank{font:700 1.8rem 'Chakra Petch',sans-serif;color:#fff;margin-top:.4rem}
+.plat .rank+span{font:400 .75rem 'JetBrains Mono',monospace;color:var(--dim)}
+.plat .go{display:block;margin-top:.8rem;font:400 .8rem 'JetBrains Mono',monospace;color:var(--cyan)}
+/* contact */
+#contact{text-align:center}
+#contact p{color:var(--dim);max-width:30em;margin:0 auto 2rem}
+#contact .cta{justify-content:center;opacity:1}
+.mf{max-width:520px;margin:2.5rem auto 0;text-align:left;display:grid;gap:1rem}
+.mf label{display:block;font:400 .8rem 'JetBrains Mono',monospace;color:var(--cyan)}
+.mf input,.mf textarea{display:block;width:100%;margin-top:.4rem;padding:.7rem .9rem;background:var(--panel);border:1px solid var(--line);border-radius:6px;color:var(--text);font:300 1rem 'Sora',system-ui,sans-serif}
+.mf textarea{min-height:130px;resize:vertical}
+.mf input:focus,.mf textarea:focus{border-color:var(--cyan);outline:none;box-shadow:0 0 16px rgba(34,228,255,.18)}
+.mf .acts{display:flex;gap:.8rem;flex-wrap:wrap}
+#ms{margin:0;min-height:1.5em;font:400 .8rem 'JetBrains Mono',monospace;color:var(--dim);max-width:none}
+footer{text-align:center;padding:2rem;color:var(--dim);font:400 .75rem 'JetBrains Mono',monospace;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(14px);transition:.6s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:560px){nav{gap:.9rem;overflow-x:auto;justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,#hero h1,.tag,.cta{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<nav aria-label="Sections"><a href="#hero">home</a><a href="#about">about</a><a href="#experience">experience</a><a href="#projects">projects</a><a href="#skills">skills</a><a href="#achievements">achievements</a><a href="#coding">coding</a><a href="#contact">contact</a></nav>
+<main>
+<section id="hero">
+ <div class="term" role="img" aria-label="Terminal booting up the portfolio">
+  <div class="bar"><i></i><i></i><i></i></div>
+  <pre id="tty"></pre>
+ </div>
+ <h1>Sri Varshni M</h1>
+ <p class="tag">Computer Science undergraduate exploring AI, Machine Learning, Generative AI and software development. I build practical tools, data-driven projects and AI-powered applications.</p>
+ <div class="cta"><a class="btn" href="#projects">View projects</a><a class="btn alt" href="#contact">Get in touch</a><a class="btn alt" data-link="resume" download hidden>Download resume</a></div>
+</section>
+
+<section id="about">
+ <h2 class="rv">About</h2>
+ <div class="panel rv">
+  <h3>B.E. Computer Science and Engineering</h3>
+  <div class="meta">St. Joseph’s College of Engineering, Chennai · Expected 2029</div>
+  <div class="score"><div>9.68<span>CGPA / 10</span></div></div>
+ </div>
+</section>
+
+<section id="experience">
+ <h2 class="rv">Experience</h2>
+ <div class="panel rv">
+  <h3>AI &amp; ML Engineering Intern</h3>
+  <div class="meta">Creator Space Lab · 2026</div>
+  <ul><li>Developed an AI-powered SQL Assistant using Python, SQL and Retrieval-Augmented Generation (RAG) to convert natural-language questions into SQL queries.</li><li>Implemented database retrieval and query workflows and explored Generative AI techniques for improved query understanding.</li></ul>
+ </div>
+</section>
+
+<section id="projects">
+ <h2 class="rv">Projects</h2>
+ <div class="row">
+  <article class="panel proj rv" tabindex="0" role="button" aria-expanded="false">
+   <h3>InnovateX</h3><div class="meta">AI-powered project evaluation platform</div>
+   <p>Evaluates project ideas for innovation, feasibility and market potential, and supports students with actionable guidance.</p>
+   <div class="more"><div><div class="chips"><span>Python</span><span>Streamlit</span><span>LLM API</span><span>SQLite</span><span>ReportLab</span></div><p>Includes personalized roadmaps, hackathon readiness analysis, PDF reports and a project-history dashboard.</p></div></div>
+   <div class="hint">click to expand</div>
+  </article>
+  <article class="panel proj rv" tabindex="0" role="button" aria-expanded="false">
+   <h3>SQL Assistant Bot</h3><div class="meta">AI · SQL · RAG</div>
+   <p>Turns natural-language questions into SQL queries and presents database results in an accessible way.</p>
+   <div class="more"><div><div class="chips"><span>Python</span><span>SQL</span><span>RAG</span><span>LLM</span></div><p>Uses database retrieval and AI-powered query generation to help users interact with data.</p></div></div>
+   <div class="hint">click to expand</div>
+  </article>
+  <article class="panel proj rv" tabindex="0" role="button" aria-expanded="false">
+   <h3>Movie Data Analysis</h3><div class="meta">Data analysis</div>
+   <p>Explored movie datasets to identify trends and communicate insights with visualizations.</p>
+   <div class="more"><div><div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span></div><p>Cleaned and processed data, performed exploratory analysis and built visualizations.</p></div></div>
+   <div class="hint">click to expand</div>
+  </article>
+  <article class="panel proj rv" tabindex="0" role="button" aria-expanded="false">
+   <h3>Mobile Usage Analysis</h3><div class="meta">Exploratory data analysis</div>
+   <p>Analyzed smartphone usage data to explore user behaviour patterns.</p>
+   <div class="more"><div><div class="chips"><span>Python</span><span>Pandas</span><span>Matplotlib</span></div><p>Cleaned data and created visual reports to communicate findings.</p></div></div>
+   <div class="hint">click to expand</div>
+  </article>
+ </div>
+</section>
+
+<section id="skills">
+ <h2 class="rv">Skills</h2>
+ <div class="skills rv">
+  <div class="panel"><h3>Programming</h3><div class="chips"><span>C</span><span>C++</span><span>Python</span><span>SQL</span></div></div>
+  <div class="panel"><h3>AI / ML</h3><div class="chips"><span>Machine Learning</span><span>Generative AI</span><span>RAG</span></div></div>
+  <div class="panel"><h3>Core</h3><div class="chips"><span>DSA</span><span>OOP</span><span>DBMS</span></div></div>
+  <div class="panel"><h3>Tools</h3><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Colab</span></div></div>
+  <div class="panel"><h3>Frameworks &amp; Data</h3><div class="chips"><span>Streamlit</span><span>SQLite</span></div></div>
+ </div>
+</section>
+
+<section id="achievements">
+ <h2 class="rv">Certifications &amp; Achievements</h2>
+ <div class="row">
+  <div class="panel rv"><h3>Certifications</h3><ul id="certlist"></ul></div>
+  <div class="panel rv"><h3>Competitive Programming &amp; Hackathons</h3><div class="meta">Learning through practice</div><p>Solved 1000+ coding problems and participated in 2 internal hackathons.</p></div>
+ </div>
+</section>
+
+<section id="coding">
+ <h2 class="rv">Coding profiles</h2>
+ <div class="skills rv">
+  <a class="panel plat" data-link="leetcode" target="_blank" rel="noopener noreferrer" hidden><h3>LeetCode</h3><div class="rank">1000+</div><span>problems solved</span><span class="go">View profile</span></a>
+  <a class="panel plat" href="https://github.com/srivarshni7" target="_blank" rel="noopener noreferrer"><h3>GitHub</h3><div class="rank">{ }</div><span>projects &amp; contributions</span><span class="go">View profile</span></a>
+ </div>
+</section>
+
+<section id="contact">
+ <h2 class="rv">Contact</h2>
+ <p class="rv">Open to AI/ML internships, software development opportunities, hackathons and collaborative projects.</p>
+ <div class="cta rv">
+  
+  <a class="btn" href="mailto:srivarshnimuthu07@gmail.com">Email</a><a class="btn alt" data-link="linkedin" target="_blank" rel="noopener noreferrer" hidden>LinkedIn</a><a class="btn alt" href="https://github.com/srivarshni7" target="_blank" rel="noopener noreferrer">GitHub</a>
+ </div>
+ <p class="rv mono">srivarshnimuthu07@gmail.com <button id="cp" class="btn alt" type="button" style="margin-left:.6rem;padding:.3rem .8rem">Copy</button></p>
+ <div class="mf rv">
+  <label>Your name<input id="mn" type="text" autocomplete="name"></label>
+  <label>Your message<textarea id="mm"></textarea></label>
+  <div class="acts"><button id="mb" class="btn" type="button">Send message</button><button id="mc" class="btn alt" type="button">Copy message</button></div>
+  <p id="ms" aria-live="polite"></p>
+ </div>
+</section>
+</main>
+<footer>© 2026 Sri Varshni M · Chennai, India</footer>
+<script>
+(function(){
+/* EDIT THESE: leave '' to hide an item. Use full https:// links. */
+var LINKS={resume:'VARSHNI_CV.pdf',linkedin:'',leetcode:''};
+var PROJ_CODE={'InnovateX':'','SQL Assistant Bot':'','Movie Data Analysis':'','Mobile Usage Analysis':''};
+var CERTS=[
+ {t:'Oracle Cloud Infrastructure 2025 AI Foundations Associate',v:''},
+ {t:'IBM Machine Learning Basics',v:''},
+ {t:'IBM SQL and Relational Databases 101',v:''},
+ {t:'NPTEL Python for Data Science',v:''},
+ {t:'SWAYAM Fundamentals of Computing',v:''}];
+function ok(u){return /^https?:\/\//i.test(u)||/^[\w.\-\/]+\.pdf$/i.test(u)}
+document.querySelectorAll('[data-link]').forEach(function(a){var u=LINKS[a.dataset.link];if(u&&ok(u)){a.href=u;a.hidden=false}});
+var cl=document.getElementById('certlist');
+CERTS.forEach(function(c){var li=document.createElement('li');li.appendChild(document.createTextNode(c.t));
+ if(c.v&&ok(c.v)){var a=document.createElement('a');a.className='vf';a.href=c.v;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Verify ↗';li.appendChild(a)}
+ cl.appendChild(li)});
+document.querySelectorAll('.proj').forEach(function(p){var u=PROJ_CODE[p.querySelector('h3').textContent];
+ if(u&&ok(u)){var a=document.createElement('a');a.className='btn alt code';a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.textContent='View code';
+  a.addEventListener('click',function(e){e.stopPropagation()});a.addEventListener('keydown',function(e){e.stopPropagation()});p.querySelector('.more>div').appendChild(a)}});
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* code rain */
+var c=document.getElementById('rain'),x=c.getContext('2d'),cols,drops,ch='01{}<>/$#ABCDEF'.split('');
+function size(){c.width=innerWidth;c.height=innerHeight;cols=Math.floor(c.width/18);drops=Array.from({length:cols},function(){return Math.random()*c.height/18})}
+size();addEventListener('resize',size);
+function draw(){if(document.hidden)return;x.fillStyle='rgba(5,10,20,.12)';x.fillRect(0,0,c.width,c.height);x.fillStyle='#22e4ff';x.font='14px monospace';
+for(var i=0;i<cols;i++){x.fillText(ch[Math.floor(Math.random()*ch.length)],i*18,drops[i]*18);if(drops[i]*18>c.height&&Math.random()>.975)drops[i]=0;drops[i]+=.6}}
+if(!reduce)setInterval(draw,60);
+/* boot sequence */
+var lines=['<b>$</b> whoami','srivarshni <em>// AI/ML &amp; software developer</em>','<b>$</b> ls skills/','ai/  ml/  python/  sql/  rag/','<b>$</b> ./scan --portfolio','<em>[ok]</em> AI projects · internship · data analysis'];
+var tty=document.getElementById('tty'),hero=document.getElementById('hero'),out='',i=0;
+function done(){hero.classList.add('go')}
+if(reduce){tty.innerHTML=lines.join('\n');done()}
+else{(function next(){if(i>=lines.length){tty.innerHTML=out+'<span class="cur"></span>';setTimeout(done,150);return}
+ var l=lines[i++],cmd=l.indexOf('<b>$')===0;
+ if(!cmd){out+=l+'\n';tty.innerHTML=out;setTimeout(next,350);return}
+ var plain=l.replace(/<[^>]+>/g,''),n=0;
+ (function t(){n++;tty.innerHTML=out+'<b>$</b>'+plain.slice(1,n)+'<span class="cur"></span>';
+  if(n<plain.length)setTimeout(t,45);else{out+=l+'\n';setTimeout(next,300)}})();
+ })()}
+/* project expand */
+document.querySelectorAll('.proj').forEach(function(p){
+ function tog(){var o=p.classList.toggle('open');p.setAttribute('aria-expanded',o);p.querySelector('.hint').textContent=o?'click to collapse':'click to expand'}
+ p.addEventListener('click',tog);p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}})});
+var cp=document.getElementById('cp');
+if(cp)cp.addEventListener('click',function(){var m='srivarshnimuthu07@gmail.com';
+ function ok(){cp.textContent='Copied'}
+ function fb(){var t=document.createElement('textarea');t.value=m;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}t.remove()}
+ if(navigator.clipboard)navigator.clipboard.writeText(m).then(ok,fb);else fb()});
+var MAIL='srivarshnimuthu07@gmail.com',mn=document.getElementById('mn'),mm=document.getElementById('mm'),ms=document.getElementById('ms');
+function copyText(t,ok){function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}
+ if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,fb);else fb()}
+function vals(){var n=mn.value.trim(),m=mm.value.trim();if(!n||!m){ms.textContent='Please enter your name and message first.';return null}return{n:n,m:m}}
+var mb=document.getElementById('mb'),mc=document.getElementById('mc');
+if(mb)mb.addEventListener('click',function(){var v=vals();if(!v)return;
+ location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Portfolio message from '+v.n)+'&body='+encodeURIComponent(v.m+'\n\n- '+v.n);
+ ms.textContent='Opening your email app. If nothing opens, tap Copy message and send it to '+MAIL+'.'});
+if(mc)mc.addEventListener('click',function(){var v=vals();if(!v)return;
+ copyText('From: '+v.n+'\n\n'+v.m,function(){ms.textContent='Message copied. Paste it into an email to '+MAIL+'.'})});
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
